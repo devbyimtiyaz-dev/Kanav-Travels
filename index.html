@@ -1,0 +1,1610 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanav Travels</title>
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Website Icon / Favicon -->
+    <link rel="icon" type="image/png" href="./image/logo.png" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Floating Call & WhatsApp -->
+    <div class="floating-actions">
+      <a href="tel:+919555222101" class="float-btn call" aria-label="Call">
+        <i class="bi bi-telephone-fill"></i>
+      </a>
+
+      <a
+        href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+        target="_blank"
+        class="float-btn whatsapp"
+        aria-label="WhatsApp"
+      >
+        <i class="bi bi-whatsapp"></i>
+      </a>
+    </div>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+      <div
+        class="container d-flex justify-content-between align-items-center flex-wrap gap-2"
+      >
+        <div class="d-flex align-items-center gap-2">
+          <img src="./image/logo.png" class="logo" />
+          <div>
+            <h6 class="mb-0 fw-bold">Kanav Travels</h6>
+            <small>Reliable Outstation & City Rides</small>
+          </div>
+        </div>
+
+        <a href="tel:+919555222101" class="top-call-btn">
+          <i class="bi bi-telephone-fill"></i> +91 92122 92509
+        </a>
+      </div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg glass-navbar sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#cab">Cab</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#packages">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#route">Route</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#whyus">Why Us</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- hero-Section -->
+    <section class="hero-booking" id="home">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <!-- LEFT CONTENT -->
+          <div class="col-lg-7">
+            <span class="hero-badge">Outstation Taxi Service</span>
+
+            <h1 class="hero-heading">
+              Book Reliable One-Way Taxi <br />
+              From <span>Delhi NCR</span>
+            </h1>
+
+            <p class="hero-subtext">
+              Travel stress-free with professional drivers, transparent pricing,
+              and 24×7 customer support across India.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-item">✔ Verified Drivers</div>
+              <div class="feature-item">✔ No Hidden Charges</div>
+              <div class="feature-item">✔ GPS Enabled Cabs</div>
+              <div class="feature-item">✔ Clean Vehicles</div>
+              <div class="feature-item">✔ On-Time Pickup</div>
+              <div class="feature-item">✔ 24×7 Support</div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn hero-primary">Request Callback</a>
+              <a href="#packages" class="btn hero-outline">View Packages</a>
+            </div>
+          </div>
+
+          <!-- RIGHT BOOKING CARD -->
+          <div class="col-lg-5">
+            <div class="booking-glass-card">
+              <h4>Instant Cab Booking</h4>
+
+              <form action="./send-inquiry.php" method="POST">
+                <input type="hidden" name="source" value="Hero Booking Form" />
+
+                <input
+                  type="text"
+                  name="name"
+                  class="form-control mb-2"
+                  placeholder="Full Name"
+                  required
+                />
+                <input
+                  type="tel"
+                  name="phone"
+                  class="form-control mb-2"
+                  placeholder="Phone Number"
+                  required
+                />
+                <input
+                  type="text"
+                  name="pickup"
+                  class="form-control mb-2"
+                  placeholder="Pickup Location"
+                  required
+                />
+                <input
+                  type="text"
+                  name="drop"
+                  class="form-control mb-2"
+                  placeholder="Drop Location"
+                  required
+                />
+
+                <button type="submit" class="btn booking-btn w-100">
+                  Book Cab Now
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="quick-booking">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge">Popular Routes</span>
+          <h2>Get Quick Cab Booking</h2>
+          <p>Instant one-way & round-trip cab booking from Delhi NCR</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- CARD -->
+          <div class="col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-left">
+                <div class="route-icon">🚕</div>
+                <div>
+                  <h5>Delhi to Himachal</h5>
+                  <span>One-Way / Round Trip</span>
+                </div>
+              </div>
+              <a href="#contact" class="route-btn">Book Now</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-left">
+                <div class="route-icon">🚕</div>
+                <div>
+                  <h5>Delhi to Manali</h5>
+                  <span>Hills • Scenic Route</span>
+                </div>
+              </div>
+              <a href="#contact" class="route-btn">Book Now</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-left">
+                <div class="route-icon">🚕</div>
+                <div>
+                  <h5>Delhi to Shimla</h5>
+                  <span>Popular Hill Station</span>
+                </div>
+              </div>
+              <a href="#contact" class="route-btn">Book Now</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-left">
+                <div class="route-icon">🚕</div>
+                <div>
+                  <h5>Delhi to Uttarakhand</h5>
+                  <span>Char Dham Routes</span>
+                </div>
+              </div>
+              <a href="#contact" class="route-btn">Book Now</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-left">
+                <div class="route-icon">🚕</div>
+                <div>
+                  <h5>Delhi to Haridwar</h5>
+                  <span>Spiritual Journey</span>
+                </div>
+              </div>
+              <a href="#contact" class="route-btn">Book Now</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-left">
+                <div class="route-icon">🚕</div>
+                <div>
+                  <h5>Delhi to Dehradun</h5>
+                  <span>Fast Highway Route</span>
+                </div>
+              </div>
+              <a href="#contact" class="route-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- cab-section -->
+    <section class="fleet-section" id="cab">
+      <div class="container">
+        <!-- SECTION HEADER -->
+        <div class="fleet-header text-center">
+          <span class="fleet-badge">Our Fleet</span>
+          <h2>Wide Range of Vehicles at Your Service</h2>
+          <p>
+            Choose from economy to premium vehicles for a comfortable journey
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- VEHICLE CARD -->
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Dzire.jpg" alt="Dzire" />
+              </div>
+              <div class="fleet-body">
+                <h5>Dzire <span>or Similar</span></h5>
+                <p>Comfortable sedan for city & outstation rides</p>
+
+                <div class="fleet-meta">
+                  <span>🚘 4+1 Seats</span>
+                  <span>🧳 2 Bags</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Xcent.webp" alt="Xcent" />
+              </div>
+              <div class="fleet-body">
+                <h5>Xcent <span>or Similar</span></h5>
+                <p>Affordable sedan with smooth performance</p>
+
+                <div class="fleet-meta">
+                  <span>🚘 4+1 Seats</span>
+                  <span>🧳 2 Bags</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Ertiga.jpg" alt="Ertiga" />
+              </div>
+              <div class="fleet-body">
+                <h5>Ertiga <span>or Similar</span></h5>
+                <p>Spacious MPV for family & group travel</p>
+
+                <div class="fleet-meta">
+                  <span>🚘 6+1 Seats</span>
+                  <span>🧳 4 Bags</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Triber.webp" alt="Triber" />
+              </div>
+              <div class="fleet-body">
+                <h5>Triber <span>or Similar</span></h5>
+                <p>Compact SUV with extra legroom</p>
+
+                <div class="fleet-meta">
+                  <span>🚘 6+1 Seats</span>
+                  <span>🧳 3 Bags</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Honda.webp" alt="Triber" />
+              </div>
+              <div class="fleet-body">
+                <h5>Honda Amaze <span>or Similar</span></h5>
+                <p>
+                  Pick Your Ride, Plan Your Trip – Our Fleet is Ready to Roll!
+                </p>
+
+                <div class="fleet-meta">
+                  <span>🚘 4+1 Seat</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Aura.webp" alt="Triber" />
+              </div>
+              <div class="fleet-body">
+                <h5>Aura<span>or Similar</span></h5>
+                <p>
+                  Pick Your Ride, Plan Your Trip – Our Fleet is Ready to Roll!
+                </p>
+
+                <div class="fleet-meta">
+                  <span>🚘 4+1 Seat</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Etios.webp" alt="Triber" />
+              </div>
+              <div class="fleet-body">
+                <h5>Etios<span>or Similar</span></h5>
+                <p>
+                  Pick Your Ride, Plan Your Trip – Our Fleet is Ready to Roll!
+                </p>
+
+                <div class="fleet-meta">
+                  <span>🚘 4+1 Seat</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="fleet-card">
+              <div class="fleet-img">
+                <img src="./image/car/Rumion.webp" alt="Triber" />
+              </div>
+              <div class="fleet-body">
+                <h5>Rumion<span>or Similar</span></h5>
+                <p>
+                  Pick Your Ride, Plan Your Trip – Our Fleet is Ready to Roll!
+                </p>
+
+                <div class="fleet-meta">
+                  <span>🚘 6+1 Seat</span>
+                </div>
+
+                <a href="#contact" class="fleet-btn">Book This Cab</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pakage SECTION -->
+    <section class="location-section" id="packages">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="location-header text-center">
+          <span class="location-badge">Service Areas</span>
+          <h2>Taxi Service Available Across Major Locations</h2>
+          <p>
+            Covering all major cities and popular destinations with reliable,
+            comfortable and on-time taxi services from Delhi NCR.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- LOCATION CARD -->
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoKhatushyam.jpg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Khatushyam</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoJaipur.webp" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Jaipur</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoLucknow.jpeg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Lucknow</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoAyodhya.jpeg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Ayodhya</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoKanpur.jpg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Kanpur</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoSalasar.jpg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Salasar</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoUttrakahnd.jpeg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Uttrakahnd</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/DelhitoBareilly.jpeg" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to Bareilly</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="location-card">
+              <div class="location-img">
+                <img src="./image/service/Delhitokanchidham.webp" alt="" />
+                <div class="img-overlay"></div>
+                <span class="route-tag">Popular Route</span>
+              </div>
+
+              <div class="location-body">
+                <h5>Delhi to kanchidham</h5>
+
+                <div class="service-tags">
+                  <span>Clean Cars</span>
+                  <span>Transparent Billing</span>
+                  <span>Reliable Service</span>
+                  <span>Courteous Chauffeurs</span>
+                </div>
+
+                <ul class="location-points">
+                  <li>Best priced car with best promise</li>
+                  <li>Free cancellation*</li>
+                  <li>24×7 customer helpline</li>
+                </ul>
+              </div>
+
+              <div class="location-actions">
+                <!-- CALL -->
+                <a href="tel:+919555222101" class="btn call-btn"> Call </a>
+
+                <!-- WHATSAPP -->
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn whatsapp-btn"
+                >
+                  WhatsApp
+                </a>
+
+                <!-- CONTACT -->
+                <a href="#contact" class="btn contact-btn"> Contact </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Route-section -->
+    <section class="route-section" id="route">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="route-header text-center">
+          <span class="route-badge">Popular Routes</span>
+          <h2>Most Booked Taxi Routes from Delhi</h2>
+          <p>Quick cab booking for one-way & round-trip travel</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- ROUTE CARD -->
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Khatushyam</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Jaipur</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Salasar</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Lucknow</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Ayodhya</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Kanpur</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Bareilly</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Nainital</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Kainchidham</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Haldwani</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Shimla</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="route-card">
+              <div class="route-icon">🚗</div>
+              <h5>Delhi to Manali</h5>
+              <div class="route-actions">
+                <a href="tel:+919555222101" class="icon-btn call">📞</a>
+
+                <a href="#contact" class="main-btn">Contact Us</a>
+
+                <a
+                  href="https://wa.me/919555222101?text=Hello%20I%20want%20to%20book%20a%20cab"
+                  target="_blank"
+                  class="icon-btn whatsapp"
+                  >💬</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Whyus -->
+    <section class="why-section" id="whyus">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="why-header text-center">
+          <span class="why-badge">Why Choose Us</span>
+          <h2>Comfort, Safety & Convenience</h2>
+          <p>Everything you need for a smooth and reliable taxi journey</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- FEATURE -->
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">❄️</div>
+              <h6>AC Cabs</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">📍</div>
+              <h6>GPS Enabled</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">📰</div>
+              <h6>Fresh Newspaper</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">💧</div>
+              <h6>Water Bottle</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">💺</div>
+              <h6>Clean Seats</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">🎵</div>
+              <h6>Music System</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">🔌</div>
+              <h6>Mobile Charger</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">🧳</div>
+              <h6>Extra Luggage Space</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">🧼</div>
+              <h6>Sanitized Daily</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">🚭</div>
+              <h6>No Smoking</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">🩺</div>
+              <h6>First Aid</h6>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="why-card">
+              <div class="why-icon">💳</div>
+              <h6>Digital Payments</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <!-- CARD -->
+          <div class="trust-card">
+            <div class="trust-icon">⭐</div>
+            <div class="trust-text">
+              <h6>Trained & Verified Chauffeurs</h6>
+              <p>Background-checked, experienced drivers</p>
+            </div>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">🛡️</div>
+            <div class="trust-text">
+              <h6>Travel Safety Guarantee</h6>
+              <p>Safe, secure & monitored journeys</p>
+            </div>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">❌</div>
+            <div class="trust-text">
+              <h6>Zero Cancellation Charges</h6>
+              <p>No hidden fees or surprise costs</p>
+            </div>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">🚘</div>
+            <div class="trust-text">
+              <h6>Clean & Well-Maintained Cabs</h6>
+              <p>Sanitized vehicles for every ride</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- how work -->
+    <section class="how-section">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="how-header text-center">
+          <span class="how-badge">How It Works</span>
+          <h2>Book Your Cab in 4 Easy Steps</h2>
+          <p>Simple, fast and hassle-free taxi booking process</p>
+        </div>
+
+        <!-- STEPS -->
+        <div class="row g-4 how-timeline">
+          <div class="col-lg-3 col-md-6">
+            <div class="how-card">
+              <div class="step-number">Step 1</div>
+              <div class="how-icon">📝</div>
+              <h5>Send Your Enquiry</h5>
+              <p>
+                Fill the form, chat with us, or call directly to share your
+                travel details.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="how-card">
+              <div class="step-number">Step 2</div>
+              <div class="how-icon">📞</div>
+              <h5>Get a Call Back</h5>
+              <p>
+                Our team contacts you to discuss your trip and suggest best
+                options.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="how-card">
+              <div class="step-number">Step 3</div>
+              <div class="how-icon">🚗</div>
+              <h5>Choose Your Ride</h5>
+              <p>
+                Select the cab that suits your budget, comfort, and travel
+                needs.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="how-card">
+              <div class="step-number">Step 4</div>
+              <div class="how-icon">✅</div>
+              <h5>Confirm & Travel</h5>
+              <p>
+                Get instant confirmation and enjoy a smooth, on-time journey.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS SECTION  -->
+    <section class="stats-section">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="stats-header">
+          <span class="stats-badge">Our Achievements</span>
+          <h2>Trusted by Thousands of Happy Travelers</h2>
+          <p>
+            Numbers that reflect our commitment to quality service and customer
+            satisfaction
+          </p>
+        </div>
+
+        <!-- STATS -->
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="stat-card">
+              <div class="stat-number">154+</div>
+              <div class="stat-label">Destinations Covered</div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stat-card">
+              <div class="stat-number">2,165+</div>
+              <div class="stat-label">Successful Trips</div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stat-card">
+              <div class="stat-number">98+</div>
+              <div class="stat-label">Routes Served</div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stat-card">
+              <div class="stat-number">117,259+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ-Section -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="faq-header">
+          <span class="faq-badge">FAQs</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>
+            Everything you need to know about our taxi services in Delhi NCR
+          </p>
+        </div>
+
+        <!-- FAQ LIST -->
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>What types of cabs are available in Delhi NCR?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                We offer hatchbacks, sedans, SUVs, luxury cars, and tempo
+                travellers for local, airport, and outstation trips.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>Do you provide airport pickup and drop services?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, we provide reliable airport pickup and drop services across
+                Delhi NCR with professional drivers.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>Can I hire a cab for local sightseeing?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Absolutely! We offer customizable local sightseeing packages
+                with hourly and full-day options.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>Are your drivers trained and professional?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                All our drivers are background-verified, experienced, polite,
+                and well-trained for customer safety.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>How can I book a taxi in Delhi NCR?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You can book instantly via our website, WhatsApp, phone call, or
+                by filling out the enquiry form.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>Is your taxi service available 24/7?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, our taxi services are available 24/7 including late night
+                and early morning pickups.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <h5>Do you offer outstation and one-way cab services?</h5>
+              <div class="faq-toggle">+</div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, we provide both one-way and round-trip outstation cab
+                services at transparent pricing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT FORM SECTION ============ -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <!-- HEADER -->
+        <div class="contact-header">
+          <span class="contact-badge">Contact Us</span>
+          <h2>Book Your Cab Instantly</h2>
+          <p>
+            Fill in your travel details and our team will contact you shortly
+          </p>
+        </div>
+
+        <!-- FORM CARD -->
+        <div class="contact-card">
+          <form action="./send-inquiry.php" method="POST">
+            <input type="hidden" name="source" value="Contact Section Form" />
+
+            <div class="form-group">
+              <input type="text" name="name" required />
+              <label>Full Name</label>
+            </div>
+
+            <div class="form-group">
+              <input type="tel" name="phone" required />
+              <label>Phone Number</label>
+            </div>
+
+            <div class="form-group">
+              <input type="text" name="pickup" required />
+              <label>Pickup Location</label>
+            </div>
+
+            <div class="form-group">
+              <input type="text" name="drop" required />
+              <label>Drop Location</label>
+            </div>
+
+            <button type="submit" class="contact-btn">Request Callback</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer-section -->
+    <footer class="footer">
+      <div class="container">
+        <!-- TOP -->
+        <div class="footer-top">
+          <div class="row g-4">
+            <!-- BRAND -->
+            <div class="col-lg-4 col-md-6">
+              <div class="footer-brand">
+                <h4>Kanav Travels</h4>
+                <p>
+                  Trusted cab service in Delhi NCR offering local, airport,
+                  outstation and one-way taxi services with professional
+                  drivers.
+                </p>
+              </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-lg-2 col-md-6">
+              <h5 class="footer-title">Quick Links</h5>
+              <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Routes</a></li>
+                <li><a href="#">Why Choose Us</a></li>
+                <li><a href="#">FAQs</a></li>
+              </ul>
+            </div>
+
+            <!-- POPULAR ROUTES -->
+            <div class="col-lg-3 col-md-6">
+              <h5 class="footer-title">Popular Routes</h5>
+              <ul class="footer-links">
+                <li><a href="#">Delhi to Jaipur</a></li>
+                <li><a href="#">Delhi to Manali</a></li>
+                <li><a href="#">Delhi to Shimla</a></li>
+                <li><a href="#">Delhi to Haridwar</a></li>
+                <li><a href="#">Delhi to Nainital</a></li>
+              </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-lg-3 col-md-6">
+              <h5 class="footer-title">Contact Us</h5>
+              <div class="footer-contact">
+                <p><span>Phone:</span> +91 9555222101</p>
+                <p><span>Email:</span> Kairavpachauri1986@gmail.com</p>
+                <p>
+                  <span>Location:</span> A-1/30, Street No. 1, Haryana Hardware
+                  Shop, Harsh Vihar, New Delhi, North East Delhi. 110093
+                </p>
+              </div>
+
+              <div class="footer-cta">
+                <h6>Need a Cab?</h6>
+                <p class="mb-2">Call or WhatsApp us anytime</p>
+                <a href="#">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footer-bottom text-center">
+          <p>© 2026 Bansal Travels. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+      emailjs.init("Mm8G-PaEWN7bt586A");
+
+      function handleForm(formId, buttonId, redirect = true) {
+        const form = document.getElementById(formId);
+        const button = document.getElementById(buttonId);
+        const text = button.querySelector(".btn-text");
+
+        if (!form) return;
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          button.classList.add("loading");
+          button.disabled = true;
+          text.textContent = "Submitting...";
+
+          emailjs
+            .sendForm("service_xllkj4l", "template_upup51r", this)
+            .then(() => {
+              if (redirect) {
+                window.location.href = "thankyou.html";
+              } else {
+                alert("✅ Request sent successfully!");
+                form.reset();
+              }
+            })
+            .catch((err) => {
+              alert("❌ Failed to send. Try again.");
+              console.error(err);
+
+              button.classList.remove("loading");
+              button.disabled = false;
+              text.textContent = "Submit";
+            });
+        });
+      }
+
+      // Contact form
+      handleForm("contactForm", "submitBtn", true);
+
+      // Hero form
+      handleForm("heroForm", "heroSubmitBtn", true);
+    </script>
+  </body>
+</html>
